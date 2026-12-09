@@ -19,9 +19,8 @@ We're the Hack Club chapter at Alliance University. We run hackathons, CTFs, and
 
 ## Get involved
 
-- Join our community: [Discord / WhatsApp link]
-- Follow us: [Instagram link]
-- Questions? Email [hackclub29@gmail.com](mailto:hackclub29@gmail.com)
+- Join our community
+- Contact Core Committee Members
 
 ## Contribute
 
